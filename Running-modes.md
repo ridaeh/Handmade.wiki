@@ -1,4 +1,4 @@
-#Running modes
+# Running modes
 We have two running modes the Dev mode and the prod mode.
 To launch the app we use one of the scripts configured in the package.json file .
 ```

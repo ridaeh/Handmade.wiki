@@ -21,7 +21,7 @@ So to forward the requests we need to setup a proxy ,for that there is two way t
  "proxy": "http://localhost:3000",
  ```
  Keep in mind that proxy only has effect in development (with npm run dev), and it is up to you to ensure that URLs like point to the right thing in production.
-For more information check this article :(Avoid CORS requests for a React App)[https://medium.com/@nabil6391/avoid-cors-requests-for-a-react-app-2988e0061c1a]
+For more information check this article :[Avoid CORS requests for a React App](https://medium.com/@nabil6391/avoid-cors-requests-for-a-react-app-2988e0061c1a)
 
 ## Pushing unwanted file to github
 Sometimes we made a lot of changes and we want to add them all to the commit so we enter 'git add . ' but the command add node_model directory and package-lock.json that we won't to add to github at all.

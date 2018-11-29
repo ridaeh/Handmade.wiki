@@ -1,4 +1,4 @@
-#Dependencies
+# Dependencies
 This is a list of the dependencies that we used and a simple explanation of why we used them.
 ## Webpack
 Webpack is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser.
